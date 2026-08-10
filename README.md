@@ -15,19 +15,19 @@ A Python simulation of converting farm biodiesel waste glycerol into liquid ammo
           │ (Crude Glycerol)            │
           ▼                             ▼
 ┌────────────────────────────────────────────────────────┐
-│ Stage I: Fixed-Bed Reformer Tube (Stainless Steel 316)  │
+│ Stage I: Fixed-Bed Reformer Tube (Stainless Steel 316) │
 │ Catalyst: Commercial Ni/Al2O3 or Ni-CeO2 (Non-Precious)│
 └─────────────────────────┬──────────────────────────────┘
                           │ (H2 + CO2 + trace CO)
                           ▼
 ┌────────────────────────────────────────────────────────┐
 │ Low-Cost Purification                                  │
-│ Dual Water Scrubbing + Activated Carbon Vessel        │
+│ Dual Water Scrubbing + Activated Carbon Vessel         │ 
 └─────────────────────────┬──────────────────────────────┘
                           │ (Purified H2)
                           ▼
 ┌────────────────────────────────────────────────────────┐
-│ Stage II: Atmospheric Ambient Electrocatalytic Reactor  │
+│ Stage II: Atmospheric Ambient Electrocatalytic Reactor |
 │ Catalyst: Abundant Fe-S / Mo-S Biomimetic Electrodes   │
 │ Power: On-Farm Solar PV / Micro-Hydro                  │
 └─────────────────────────┬──────────────────────────────┘
