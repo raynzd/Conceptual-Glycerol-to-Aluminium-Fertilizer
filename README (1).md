@@ -44,8 +44,6 @@ pip3 install -r requirements.txt
 python3 simulate.py
 ```
 
-That's it — one command runs the batch simulation and prints the results, then saves two charts to `output/`.
-
 ## Files
 
 - `simulate.py` — all the process chemistry, economics, and the main run. Settings (batch size, conversion rates, prices, etc.) are plain variables near the top of the file — edit them directly to try different conditions.
@@ -59,8 +57,6 @@ Two extra analyses are built in but off by default. Open `simulate.py` and flip 
 RUN_SENSITIVITY = True    # sweeps reformer conversion and plots the effect on NH3 yield/profit
 RUN_MONTE_CARLO = True    # runs many randomized trials to see how uncertain the outcome is
 ```
-
-Then run `python3 simulate.py` again — the extra charts land in `output/` alongside the baseline ones.
 
 ## What each stage does
 
@@ -78,11 +74,11 @@ Running `simulate.py` prints:
 
 And saves to `output/`:
 - `mass_flow.png` — how much mass survives each stage
-- `economics.png` — revenue vs. cost breakdown
+- `economics.png` — revenue and cost breakdown
 
 ## A note on Stage II
 
-The ambient electrocatalytic ammonia synthesis step (Stage II) models a technology that is still an active area of research, not a proven, deployable process. Reported faradaic efficiencies for real ambient nitrogen-reduction catalysts are typically much lower than the 35% assumed here as a baseline, and some early "breakthrough" results in this field were later found to be false positives from trace nitrogen contamination rather than real electrochemical fixation. This simulation should be read as a mass/energy-balance and economics model of what *would* be required if that technology matures — not a claim that the system works as built today.
+The ambient electrocatalytic ammonia synthesis step (Stage II) uses a technology that is still an active area of research, not a proven, deployable process. Reported efficiencies for real ambient nitrogen-reduction catalysts are typically much lower than the 35% assumed here as a baseline. Some early "breakthrough" results in this field were later found to be false positives from trace nitrogen contamination rather than real electrochemical fixation. This simulation should be seen as a mass/energy-balance and economics model of what *would* be required if that technology develops. This is not a claim that the system works if built today.
 
 ## Development Note
 
